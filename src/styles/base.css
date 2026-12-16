@@ -20,7 +20,7 @@
     margin:0; background:var(--navy); color:var(--ivory);
     font-family:var(--body-serif); font-size:1.125rem; line-height:1.55;
     padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
-    overflow-x:hidden;
+    overflow-x:clip;
   }
   h1,h2,h3,p,ul,ol,figure{ margin:0; }
   ul{ padding:0; list-style:none; }
