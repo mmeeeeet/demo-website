@@ -18,7 +18,7 @@
   /* ---------- the walk : scroll camera ---------- */
   .walk{ position:relative; height:520vh; background:linear-gradient(180deg, var(--navy), #1c0d47 55%, var(--navy)); }
   .walk-sticky{ position:sticky; top:0; height:100svh; overflow:hidden; }
-  .walk-slide{ position:absolute; inset:0; opacity:0; will-change:transform,opacity; }
+  .walk-slide{ position:absolute; inset:0; opacity:0; will-change:transform,opacity; pointer-events:none; }
   .walk-slide img{ width:100%; height:100%; object-fit:cover; }
   .walk-slide::after{ content:""; position:absolute; inset:0; background:linear-gradient(200deg, rgba(13,5,33,.18) 40%, rgba(13,5,33,.78) 100%); }
   .walk-copy{
@@ -32,7 +32,7 @@
     transition:opacity .5s;
   }
   .walk-rail{
-    position:absolute; z-index:6; right:clamp(.9rem,3.5vw,2.6rem); top:50%; transform:translateY(-50%);
+    position:absolute; z-index:20; right:clamp(.9rem,3.5vw,2.6rem); top:50%; transform:translateY(-50%);
     display:flex; flex-direction:column; gap:.4rem;
   }
   .walk-rail button{
@@ -46,7 +46,7 @@
   .walk-rail .rname{ display:none; }
   @media (min-width:760px){ .walk-rail .rname{ display:inline; } }
   .back-to-lake{
-    position:absolute; z-index:6; left:50%; transform:translateX(-50%); bottom:1.4rem;
+    position:absolute; z-index:20; left:50%; transform:translateX(-50%); bottom:1.4rem;
     background:rgba(13,5,33,.5); backdrop-filter:blur(8px);
   }
   .walk-noscript{ display:none; }
