@@ -4,7 +4,7 @@ import { prefersReducedMotion } from '../lib/scroll';
 
 /**
  * The levels explorer. Hovering, focusing or tapping a level swaps the
- * photograph, caption, description and facts with a short crossfade —
+ * photograph, caption and facts with a short crossfade —
  * the house "answers" without a page change.
  */
 
@@ -12,7 +12,6 @@ export function initLevels(): void {
   const reduced = prefersReducedMotion();
   const image = el<HTMLImageElement>('levelImg');
   const caption = el<HTMLElement>('levelCap');
-  const description = el<HTMLParagraphElement>('levelDesc');
   const floorSpace = el<HTMLElement>('levelSqm');
   const sleeps = el<HTMLElement>('levelSleeps');
   const price = el<HTMLElement>('levelPrice');
@@ -31,7 +30,6 @@ export function initLevels(): void {
         image.src = level.image;
         image.alt = level.alt;
         caption.textContent = level.caption;
-        description.textContent = level.description;
         floorSpace.textContent = level.floorSpace;
         sleeps.textContent = level.sleeps;
         price.textContent = `$${level.pricePerNight}`;
