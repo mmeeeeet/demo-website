@@ -167,6 +167,10 @@
   }
   .book-summary .est{ font-family:var(--serif); font-size:1.5rem; }
   .book-summary .est b{ color:#9c7c1e; }
+  .bk-panel{ grid-column:1 / -1; border:1px solid var(--champagne); background:rgba(212,175,55,.08); padding:1rem 1.1rem; }
+  .bk-panel p{ margin:0 0 .7rem; font-size:.95rem; text-transform:none; letter-spacing:normal; font-family:var(--serif-body, inherit); color:inherit; }
+  .bk-panel-row{ display:flex; gap:.6rem; flex-wrap:wrap; }
+  .btn-small{ padding:.55rem 1.1rem; font-size:.66rem; }
   .book-summary span{ font-family:var(--sans); font-size:.66rem; letter-spacing:.22em; text-transform:uppercase; color:#574e7d; }
   form.book .btn{ grid-column:1 / -1; background:var(--ink); border-color:var(--ink); color:var(--ivory); min-height:3.4rem; }
   form.book .btn:hover{ background:#9c7c1e; border-color:#9c7c1e; color:#fff; }
