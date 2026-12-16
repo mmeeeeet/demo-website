@@ -8,7 +8,7 @@ import { el } from '../lib/dom';
  * so the mailto *is* the booking channel.
  */
 
-const CONCIERGE_EMAIL = 'stay@maison-riviera.example';
+const CONCIERGE_EMAIL = 'meetgoswami0707@gmail.com';
 const MS_PER_DAY = 86_400_000;
 
 function toISODate(date: Date): string {
