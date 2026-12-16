@@ -1,0 +1,35 @@
+/* The walk: a sticky stage the scroll camera travels through. */
+  .walk{ position:relative; height:520vh; background:linear-gradient(180deg, var(--navy), #1c0d47 55%, var(--navy)); }
+  .walk-sticky{ position:sticky; top:0; height:100svh; overflow:hidden; }
+  .walk-slide{ position:absolute; inset:0; opacity:0; will-change:transform,opacity; }
+  .walk-slide img{ width:100%; height:100%; object-fit:cover; }
+  .walk-slide::after{ content:""; position:absolute; inset:0; background:linear-gradient(200deg, rgba(13,5,33,.18) 40%, rgba(13,5,33,.78) 100%); }
+  .walk-copy{
+    position:absolute; z-index:3; left:clamp(1.25rem,6vw,5rem); bottom:clamp(4.2rem,10vh,6.5rem);
+    max-width:32rem; padding-right:1.25rem; opacity:0;
+  }
+  .walk-copy h3{ font-family:var(--serif); font-weight:600; font-size:clamp(2.2rem,6vw,4.2rem); line-height:1.05; margin:.7rem 0 .8rem; }
+  .walk-copy p{ font-size:clamp(1.1rem,2.2vw,1.3rem); color:var(--ivory-dim); max-width:30rem; }
+  .walk-head{
+    position:absolute; z-index:5; top:5.2rem; left:0; right:0; text-align:center; pointer-events:none;
+    transition:opacity .5s;
+  }
+  .walk-rail{
+    position:absolute; z-index:6; right:clamp(.9rem,3.5vw,2.6rem); top:50%; transform:translateY(-50%);
+    display:flex; flex-direction:column; gap:.4rem;
+  }
+  .walk-rail button{
+    display:flex; align-items:center; gap:.6rem; justify-content:flex-end;
+    background:none; border:0; color:var(--ivory-dim); min-height:2.5rem; padding:.3rem .2rem;
+    font-family:var(--sans); font-size:.64rem; letter-spacing:.26em; text-transform:uppercase;
+  }
+  .walk-rail .tick{ width:1.6rem; height:1px; background:var(--ivory-dim); opacity:.5; transition:all .4s; }
+  .walk-rail button.active{ color:var(--champagne-2); }
+  .walk-rail button.active .tick{ width:2.8rem; background:var(--champagne); opacity:1; }
+  .walk-rail .rname{ display:none; }
+  @media (min-width:760px){ .walk-rail .rname{ display:inline; } }
+  .back-to-lake{
+    position:absolute; z-index:6; left:50%; transform:translateX(-50%); bottom:1.4rem;
+    background:rgba(13,5,33,.5); backdrop-filter:blur(8px);
+  }
+  .walk-noscript{ display:none; }
