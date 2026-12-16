@@ -283,7 +283,14 @@
         <span id="bkNights">Choose dates to see your estimate</span>
         <span class="est" id="bkTotal"></span>
       </div>
-      <button class="btn" type="submit">Request these dates →</button>
+      <a class="btn" id="bkSend" target="_top" href="#">Request these dates →</a>
+      <div class="bk-panel" id="bkPanel" hidden>
+        <p>Your request is ready. If your mail app didn't open, use one of these:</p>
+        <div class="bk-panel-row">
+          <a class="btn btn-small" id="bkMail2" target="_top" href="#">Open in Mail</a>
+          <button class="btn btn-small" type="button" id="bkCopy">Copy request details</button>
+        </div>
+      </div>
     </form>
   </div>
 </section>
