@@ -1,6 +1,6 @@
 /* Content sections: manifesto, levels, table, terrace moment, finish, reserve, footer. */
 /* ---------- manifesto ---------- */
-  .manifesto{ background:var(--ivory); color:var(--ink); padding:clamp(4.5rem,10vw,7.5rem) clamp(1.25rem,6vw,5rem); }
+  .manifesto{ background:var(--ivory); color:var(--ink); padding:clamp(8rem,15vw,12rem) clamp(1.25rem,6vw,5rem); }
   .manifesto .inner{ max-width:68rem; margin:0 auto; }
   .manifesto h2{
     font-family:var(--serif); font-weight:500; font-size:clamp(1.9rem,4.6vw,3.4rem);
@@ -52,7 +52,7 @@
   .walk-noscript{ display:none; }
 
 /* ---------- levels explorer ---------- */
-  .levels{ background:linear-gradient(180deg, #22105c, var(--navy-2) 62%); padding:clamp(4.5rem,10vw,7.5rem) clamp(1.25rem,6vw,5rem); border-top:1px solid var(--line); }
+  .levels{ background:linear-gradient(180deg, #22105c, var(--navy-2) 62%); padding:clamp(8rem,15vw,12rem) clamp(1.25rem,6vw,5rem); border-top:1px solid var(--line); }
   .levels .inner{ max-width:72rem; margin:0 auto; }
   .levels h2{ font-family:var(--serif); font-weight:500; font-size:clamp(1.9rem,4.4vw,3.1rem); margin-top:1rem; line-height:1.2; }
   .levels .lede{ color:var(--ivory-dim); font-size:1.2rem; max-width:38rem; margin-top:1rem; }
@@ -85,7 +85,7 @@
   .level-desc{ margin-top:1.1rem; color:var(--ivory-dim); font-size:1.18rem; max-width:36rem; min-height:3.4em; }
 
 /* ---------- table ---------- */
-  .table-sec{ background:var(--ivory); color:var(--ink); padding:clamp(4.5rem,10vw,7.5rem) clamp(1.25rem,6vw,5rem); }
+  .table-sec{ background:var(--ivory); color:var(--ink); padding:clamp(8rem,15vw,12rem) clamp(1.25rem,6vw,5rem); }
   .table-sec .inner{ max-width:72rem; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,5vw,4.5rem); align-items:start; }
   @media (max-width:860px){ .table-sec .inner{ grid-template-columns:1fr; } }
   .table-sec figure{ overflow:hidden; border-radius:.35rem; }
@@ -119,7 +119,7 @@
   .moment blockquote footer{ margin-top:1.1rem; font-family:var(--sans); font-style:normal; font-size:.68rem; letter-spacing:.3em; text-transform:uppercase; color:var(--champagne-2); }
 
 /* ---------- the finish (for clients) ---------- */
-  .finish{ background:linear-gradient(180deg, var(--navy-2), var(--navy)); padding:clamp(4.5rem,10vw,7.5rem) clamp(1.25rem,6vw,5rem); border-top:1px solid var(--line); }
+  .finish{ background:linear-gradient(180deg, var(--navy-2), var(--navy)); padding:clamp(8rem,15vw,12rem) clamp(1.25rem,6vw,5rem); border-top:1px solid var(--line); }
   .finish .inner{ max-width:72rem; margin:0 auto; }
   .finish h2{ font-family:var(--serif); font-weight:500; font-size:clamp(1.9rem,4.4vw,3.1rem); line-height:1.2; margin-top:1rem; max-width:24ch; }
   .finish h2 em{ color:var(--champagne-2); }
@@ -147,7 +147,7 @@
   .tier .btn{ margin-top:auto; }
 
 /* ---------- reserve ---------- */
-  .reserve{ background:var(--ivory); color:var(--ink); padding:clamp(4.5rem,10vw,7rem) clamp(1.25rem,6vw,5rem); }
+  .reserve{ background:var(--ivory); color:var(--ink); padding:clamp(8rem,15vw,11rem) clamp(1.25rem,6vw,5rem); }
   .reserve .inner{ max-width:72rem; margin:0 auto; display:grid; grid-template-columns:1fr 1.1fr; gap:clamp(2rem,5vw,4.5rem); }
   @media (max-width:860px){ .reserve .inner{ grid-template-columns:1fr; } }
   .reserve h2{ font-family:var(--serif); font-weight:500; font-size:clamp(1.9rem,4.4vw,3rem); line-height:1.18; margin-top:1rem; }
