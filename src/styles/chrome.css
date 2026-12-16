@@ -1,0 +1,42 @@
+/* Fixed chrome: scroll progress line, navigation, scene counter. */
+  .progress-line{
+    position:fixed; top:0; left:0; height:2px; width:0%;
+    background:linear-gradient(90deg,var(--royal),var(--champagne),var(--champagne-2));
+    z-index:80;
+  }
+  nav{
+    position:fixed; top:0; left:0; right:0; z-index:70;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:.9rem clamp(1rem,4vw,2.75rem);
+    transition:background .45s ease, box-shadow .45s ease, padding .45s ease;
+  }
+  nav.scrolled{ background:rgba(13,5,33,.88); backdrop-filter:blur(14px); box-shadow:0 1px 0 var(--line); padding-top:.6rem; padding-bottom:.6rem; }
+  .brand{ font-family:var(--serif); font-weight:600; font-size:1.15rem; letter-spacing:.14em; text-decoration:none; display:flex; align-items:baseline; gap:.6rem; min-height:2.75rem; align-items:center; }
+  .brand small{ font-family:var(--sans); font-size:.6rem; letter-spacing:.3em; color:var(--champagne); text-transform:uppercase; }
+  .nav-links{ display:flex; gap:.25rem; align-items:center; }
+  .nav-links a{
+    font-family:var(--sans); font-size:.74rem; letter-spacing:.22em; text-transform:uppercase;
+    text-decoration:none; padding:.8rem .8rem; min-height:2.75rem; display:inline-flex; align-items:center;
+    opacity:.85; transition:opacity .3s,color .3s;
+  }
+  .nav-links a:hover{ opacity:1; color:var(--champagne-2); }
+  .nav-cta{
+    border:1px solid var(--champagne); border-radius:999px; color:var(--champagne-2) !important;
+    padding:.55rem 1.15rem !important; margin-left:.5rem; opacity:1 !important;
+  }
+  .nav-cta:hover{ background:var(--champagne); color:var(--navy) !important; }
+  @media (max-width:640px){
+    .nav-links a:not(.nav-cta){ display:none; }
+    nav{ padding-left:1rem; padding-right:1rem; max-width:100vw; }
+    .brand{ font-size:.98rem; letter-spacing:.1em; white-space:nowrap; }
+    .brand small{ display:none; }
+    .nav-cta{ margin-left:0; padding:.5rem .95rem !important; }
+  }
+
+  .scene-counter{
+    position:fixed; left:clamp(.9rem,3vw,2rem); bottom:calc(max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 1rem);
+    z-index:70; font-family:var(--sans); font-size:.68rem; letter-spacing:.3em; color:var(--ivory-dim);
+    text-transform:uppercase; display:flex; align-items:center; gap:.6rem; pointer-events:none;
+    mix-blend-mode:difference;
+  }
+  .scene-counter b{ color:var(--champagne-2); font-weight:500; font-variant-numeric:tabular-nums; }
