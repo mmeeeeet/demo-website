@@ -15,9 +15,7 @@ export function initMenu(): void {
         const left = document.createElement('div');
         const name = document.createElement('h3');
         name.textContent = item.name;
-        const description = document.createElement('p');
-        description.textContent = item.description;
-        left.append(name, description);
+        left.append(name);
 
         const price = document.createElement('span');
         price.className = 'price';
