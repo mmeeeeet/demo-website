@@ -1,0 +1,32 @@
+/* Design tokens, reset and base elements. */
+
+  :root{
+    --navy:#0d0521;
+    --navy-2:#170b38;
+    --navy-3:#2a1470;
+    --royal:#2e3fa3;
+    --ivory:#f7f1de;
+    --ivory-dim:#d3c9ec;
+    --champagne:#d4af37;
+    --champagne-2:#f0d98c;
+    --ink:#1e113e;
+    --line:rgba(212,175,55,.38);
+    --serif:'Bodoni Moda',Didot,'Bodoni MT',Georgia,serif;
+    --body-serif:'Cormorant Garamond',Georgia,serif;
+    --sans:'Cinzel',Didot,Georgia,serif;
+  }
+  html{ scroll-behavior:smooth; }
+  body{
+    margin:0; background:var(--navy); color:var(--ivory);
+    font-family:var(--body-serif); font-size:1.125rem; line-height:1.55;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+    overflow-x:hidden;
+  }
+  h1,h2,h3,p,ul,ol,figure{ margin:0; }
+  ul{ padding:0; list-style:none; }
+  img{ display:block; max-width:100%; }
+  img, input, select, textarea, button, .tier, figure{ box-sizing:border-box; }
+  a{ color:inherit; }
+  button{ font:inherit; cursor:pointer; }
+  section{ scroll-margin-top:4.5rem; }
+  ::selection{ background:var(--champagne); color:var(--navy); }
