@@ -85,7 +85,7 @@ export function initBooking(): void {
         `Guests: ${guests.value}`,
         `Estimate: ${formatDollars(nights * level.pricePerNight)}`,
         '',
-        'Sent from the Maison Riviera demo website.',
+        'Interested.',
       ].join('\n'),
     };
   }
