@@ -16,13 +16,14 @@
     --body-serif:'Cormorant Garamond',Georgia,serif;
     --sans:'Cinzel',Didot,Georgia,serif;
   }
-  html{ scroll-behavior:smooth; }
+  html{ scroll-behavior:smooth; overflow-x:hidden; overflow-x:clip; width:100%; max-width:100%; -webkit-text-size-adjust:100%; text-size-adjust:100%; }
   body{
-    margin:0; background:var(--navy); color:var(--ivory);
+    margin:0; width:100%; max-width:100%; background:var(--navy); color:var(--ivory);
     font-family:var(--body-serif); font-size:1.125rem; line-height:1.55;
     padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
-    overflow-x:clip;
+    overflow-x:hidden; overflow-x:clip;
   }
+  *, *::before, *::after{ box-sizing:border-box; }
   h1,h2,h3,p,ul,ol,figure{ margin:0; }
   ul{ padding:0; list-style:none; }
   img{ display:block; max-width:100%; }
