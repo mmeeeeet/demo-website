@@ -1,16 +1,18 @@
 /* Shared components: section labels and buttons. */
 .label{
-    font-family:var(--sans); font-size:.72rem; font-weight:500;
-    letter-spacing:.34em; text-transform:uppercase; color:var(--champagne);
+    font-family:var(--sans); font-size:.68rem; font-weight:500;
+    letter-spacing:.38em; text-transform:uppercase; color:var(--champagne);
+    display:flex; align-items:center; gap:1rem;
   }
+  .label::before{ content:""; width:2.75rem; height:1px; background:linear-gradient(90deg,transparent,var(--champagne)); flex:none; opacity:.7; }
   .label.dark{ color:#9c7c1e; }
 .btn{
     display:inline-flex; align-items:center; justify-content:center; gap:.6rem;
     min-height:3rem; padding:.7rem 1.7rem; border-radius:999px;
     font-family:var(--sans); font-size:.76rem; letter-spacing:.24em; text-transform:uppercase;
-    text-decoration:none; border:1px solid var(--champagne); color:var(--champagne-2);
+    text-decoration:none; border:1px solid rgba(212,175,55,.65); color:var(--champagne-2);
     background:rgba(13,5,33,.35); backdrop-filter:blur(6px);
-    transition:background .35s,color .35s,transform .35s;
+    transition:background .6s ease,color .6s ease,transform .6s ease,border-color .6s ease;
   }
   .btn:hover{ background:var(--champagne); color:var(--navy); transform:translateY(-1px); }
   .btn.solid{ background:var(--champagne); color:var(--navy); }

@@ -10,7 +10,8 @@
     --champagne:#d4af37;
     --champagne-2:#f0d98c;
     --ink:#1e113e;
-    --line:rgba(212,175,55,.38);
+    --line:rgba(212,175,55,.22);
+    --line-soft:rgba(212,175,55,.14);
     --serif:'Bodoni Moda',Didot,'Bodoni MT',Georgia,serif;
     --body-serif:'Cormorant Garamond',Georgia,serif;
     --sans:'Cinzel',Didot,Georgia,serif;
