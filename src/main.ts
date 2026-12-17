@@ -13,6 +13,7 @@ import { initChrome } from './modules/chrome';
 import { initHero } from './modules/hero';
 import { initLevels } from './modules/levels';
 import { initMenu } from './modules/menu';
+import { initMotion } from './modules/motion';
 import { initReveal } from './modules/reveal';
 import { initWalk } from './modules/walk';
 
@@ -22,4 +23,7 @@ initWalk();
 initLevels();
 initMenu();
 initBooking();
+/* Motion claims the split headlines and cards (removing their `.rv`)
+   before the reveal pass runs, so the two never fight over them. */
+initMotion();
 initReveal();
